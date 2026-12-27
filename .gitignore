@@ -1,0 +1,19 @@
+# the game and everything made from it
+game_files
+src/recomp/gen/
+saves/
+*.iso
+*.xbe
+# builds
+build/
+deps/
+android/out/
+android/build-number
+*.apk
+*.keystore
+# runs
+*.bmp
+*.log
+.env
+__pycache__/
+pgo/*.gcda

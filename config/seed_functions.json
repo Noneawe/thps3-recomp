@@ -1,0 +1,86 @@
+[
+ {
+  "start": "0x0001DF70",
+  "note": "pointer from .text 0x0001DFF8"
+ },
+ {
+  "start": "0x000210B0",
+  "note": "reached only by a jump"
+ },
+ {
+  "start": "0x0002C370",
+  "note": "pointer: .data 0x21e8f4 1"
+ },
+ {
+  "start": "0x0005B0D0",
+  "note": "pointer from .text 0x0005AD50"
+ },
+ {
+  "start": "0x0005E1E0",
+  "note": "pointer from .data 0x0021EAFC"
+ },
+ {
+  "start": "0x00077AD0",
+  "note": "pointer from .text 0x00078292"
+ },
+ {
+  "start": "0x000ACAB0",
+  "note": "pointer from .text 0x000AE2DA"
+ },
+ {
+  "start": "0x000C8DF0",
+  "note": "reached only by a jump"
+ },
+ {
+  "start": "0x001D8740",
+  "note": "pointer from BINKDATA 0x003E1DDC"
+ },
+ {
+  "start": "0x001DB600",
+  "note": "pointer from BINKDATA 0x003E1F64"
+ },
+ {
+  "start": "0x001DB950",
+  "note": "pointer from BINKDATA 0x003E1F34"
+ },
+ {
+  "start": "0x001DD46C",
+  "note": "called from XInitDevices table, missing in a run"
+ },
+ {
+  "start": "0x001DD583",
+  "note": "pointer from XPP 0x001DD38C"
+ },
+ {
+  "start": "0x001DDD32",
+  "note": "pointer from XPP 0x001DD458"
+ },
+ {
+  "start": "0x001DE50C",
+  "note": "pointer from XPP 0x001DD2DC"
+ },
+ {
+  "start": "0x001DEADA",
+  "note": "pointer from XPP 0x001DD418"
+ },
+ {
+  "start": "0x001DEB1B",
+  "note": "pointer from XPP 0x001DD448"
+ },
+ {
+  "start": "0x001DEB3F",
+  "note": "pointer from XPP 0x001DD430"
+ },
+ {
+  "start": "0x001DED5C",
+  "note": "pointer from XPP 0x001DD394"
+ },
+ {
+  "start": "0x001DF331",
+  "note": "pointer from XPP 0x001DD390"
+ },
+ {
+  "start": "0x001E2D22",
+  "note": "pointer from XPP 0x001DD45C"
+ }
+]
